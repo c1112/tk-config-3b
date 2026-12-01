@@ -44,7 +44,7 @@ keys:
         type: int
     version:
         type: int
-        format_spec: "04"
+        format_spec: "03"
     timestamp:
         type: str
     width:
