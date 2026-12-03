@@ -61,7 +61,7 @@ settings.tk-nuke-writenode.shot:
     proxy_render_template:
     publish_template: nuke_shot_render_pub_exr
     render_template: nuke_shot_render_exr
-    settings: { datatype: 16 bit, compression: PIZ, channels: all, interleave: channels, first_part: rgb}
+    settings: { datatype: 16 bit half, compression: PIZ Wavelet (32 scanlines), channels: all, interleave: channels, first_part: rgb}
     tank_type: Rendered Image
     tile_color: []
     promote_write_knobs: []
