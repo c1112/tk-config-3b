@@ -336,6 +336,10 @@ settings.tk-multi-workfiles2.nuke.shot_step:
       filters:
       link_field: entity
       hierarchy: [step]
+  my_tasks_filters:
+    - [task_assignees, is, '{context.user}']
+    - [sg_status_list, is_not, 'fin']
+    - [sg_status_list, is_not, 'na']
   location: "@apps.tk-multi-workfiles2.location"
 
 ################################################################################
